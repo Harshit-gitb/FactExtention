@@ -4,3 +4,4 @@ let FactData = async () => {
    let data = await res.json();
    newFact.textContent = data.text;
 }
+let FactRelode = document.getElementById("newFactBtn").addEventListener('click', FactData);
