@@ -5,3 +5,7 @@ let FactData = async () => {
    newFact.textContent = data.text;
 }
 let FactRelode = document.getElementById("newFactBtn").addEventListener('click', FactData);
+document.getElementById("goBackBtn").addEventListener("click", () => {
+   chrome.tabs.create({ url: 'chrome://newtab' });
+   window.close();
+});

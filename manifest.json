@@ -6,7 +6,9 @@
    "chrome_url_overrides": {
       "newtab": "index.html"
    },
-   "permissions": [],
+   "permissions": [
+      "tabs"
+   ],
    "icons": {
       "128": "./icon.png"
    }
